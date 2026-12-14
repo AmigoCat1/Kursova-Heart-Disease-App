@@ -1,0 +1,31 @@
+{
+  "model_name": "Logistic Regression",
+  "best_parameters": {
+    "model__C": 10,
+    "model__class_weight": null
+  },
+  "feature_names": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "target_classes": {
+    "0": "Відсутність захворювання",
+    "1": "Наявність захворювання"
+  },
+  "random_state": 42,
+  "train_size": 242,
+  "test_size": 61,
+  "python_version": "3.13.18",
+  "sklearn_version": "1.6.1"
+}
